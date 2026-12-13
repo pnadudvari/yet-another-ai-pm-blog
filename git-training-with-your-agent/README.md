@@ -5,7 +5,7 @@ A hands-on git training for product managers and other business users, **run by 
 You won't learn to type git commands. You'll learn to **judge what your agent proposes**: where your work ends up, what's safe, what can be lost, and what overwrites what. The agent types the commands; you decide.
 
 > Version 0.2. All practice content is fictional.
-> Background: [yet another AI PM](https://yetanotheraipm.substack.com/), the blog this training comes from
+> Background: [Git for product managers: you don't need the commands, you need the judgement](https://yetanotheraipm.substack.com/p/git-for-product-managers-you-dont), the post on the [yet another AI PM](https://yetanotheraipm.substack.com/) blog that this training comes from
 
 ## What it is
 
